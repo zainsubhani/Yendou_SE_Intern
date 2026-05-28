@@ -6,7 +6,7 @@
 }
 
 .counter-panel {
-  width: min(100%, 420px);
+  width: min(100%, 440px);
   display: grid;
   gap: 22px;
   padding: 34px;
@@ -176,6 +176,126 @@
   }
 }
 
+@media (min-width: 1280px) {
+  .app-shell {
+    padding: 48px;
+  }
+
+  .counter-panel {
+    width: 460px;
+    gap: 24px;
+    padding: 38px;
+  }
+
+  .counter-panel h1 {
+    font-size: 46px;
+  }
+
+  .toast {
+    width: 620px;
+    min-height: 148px;
+    gap: 28px;
+    padding: 38px 48px 38px 36px;
+  }
+
+  .toast-icon {
+    width: 64px;
+    height: 64px;
+    flex-basis: 64px;
+  }
+
+  .toast-title {
+    font-size: 38px;
+  }
+
+  .toast-message {
+    font-size: 31px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .app-shell {
+    padding: 28px;
+  }
+
+  .counter-panel {
+    width: min(100%, 420px);
+  }
+
+  .toast {
+    width: min(82vw, 520px);
+    min-height: 124px;
+    gap: 20px;
+    padding: 30px 36px 30px 28px;
+  }
+
+  .toast-icon {
+    width: 52px;
+    height: 52px;
+    flex-basis: 52px;
+  }
+
+  .toast-title {
+    font-size: 30px;
+  }
+
+  .toast-message {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    align-items: start;
+    padding: 28px 20px;
+  }
+
+  .counter-panel {
+    width: min(100%, 390px);
+    gap: 20px;
+    padding: 28px;
+  }
+
+  .counter-panel h1 {
+    font-size: 38px;
+  }
+
+  .counter-value {
+    font-size: 18px;
+  }
+
+  .toast-viewport {
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .toast {
+    width: 100%;
+    min-height: 108px;
+    gap: 18px;
+    padding: 24px 28px 24px 22px;
+  }
+
+  .toast-icon {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+  }
+
+  .toast-copy {
+    gap: 8px;
+  }
+
+  .toast-title {
+    font-size: 27px;
+  }
+
+  .toast-message {
+    font-size: 22px;
+  }
+}
+
 @media (max-width: 560px) {
   .app-shell {
     align-items: start;
@@ -183,6 +303,8 @@
   }
 
   .counter-panel {
+    width: 100%;
+    gap: 18px;
     padding: 24px;
   }
 
@@ -229,5 +351,58 @@
 
   .toast-message {
     font-size: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .app-shell {
+    padding: 18px 12px;
+  }
+
+  .counter-panel {
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .counter-panel h1 {
+    font-size: 30px;
+  }
+
+  .counter-widget {
+    padding: 16px;
+  }
+
+  .counter-value {
+    font-size: 17px;
+  }
+
+  .toast-viewport {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .toast {
+    gap: 12px;
+    padding: 16px 14px;
+    border-radius: 14px;
+  }
+
+  .toast-icon {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+  }
+
+  .toast-title {
+    font-size: 20px;
+  }
+
+  .toast-message {
+    font-size: 16px;
   }
 }

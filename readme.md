@@ -18,6 +18,10 @@ Small TypeScript React application for the Yendou software engineering case stud
 - The UI includes keyboard focus styles and an accessible live region for toast updates.
 - `npm run lint` and `npm run build` pass.
 
+## State behavior
+
+The counter resets to `0` after a page refresh because the value is stored in React state with `useState`. React state lives in memory for the current page session only. Persisting the value across reloads would require adding storage such as `localStorage`, session storage, or a backend.
+
 ## Run locally
 
 ```bash
