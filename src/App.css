@@ -84,13 +84,6 @@
   outline-offset: 3px;
 }
 
-.toast-viewport {
-  position: fixed;
-  right: 32px;
-  bottom: 32px;
-  z-index: 10;
-}
-
 .toast {
   position: relative;
   display: flex;
@@ -264,12 +257,6 @@
     font-size: 18px;
   }
 
-  .toast-viewport {
-    right: 20px;
-    bottom: 20px;
-    left: 20px;
-  }
-
   .toast {
     width: 100%;
     min-height: 108px;
@@ -319,12 +306,6 @@
 
   .increment-button {
     width: 100%;
-  }
-
-  .toast-viewport {
-    right: 16px;
-    bottom: 16px;
-    left: 16px;
   }
 
   .toast {
@@ -378,12 +359,6 @@
 
   .counter-value {
     font-size: 17px;
-  }
-
-  .toast-viewport {
-    right: 12px;
-    bottom: 12px;
-    left: 12px;
   }
 
   .toast {

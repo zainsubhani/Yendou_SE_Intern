@@ -1,7 +1,18 @@
 import { useCounter } from '../context/useCounter'
 
-export function Counter() {
+type CounterProps = {
+  onIncremented: (count: number) => void
+}
+
+export function Counter({ onIncremented }: CounterProps) {
   const { count, increment } = useCounter()
+
+  const handleIncrement = () => {
+    const nextCount = count + 1
+
+    increment()
+    onIncremented(nextCount)
+  }
 
   return (
     <div className="counter-widget">
@@ -9,7 +20,7 @@ export function Counter() {
       <button
         type="button"
         className="increment-button"
-        onClick={increment}
+        onClick={handleIncrement}
         aria-label="Increment counter by one"
       >
         +1
